@@ -399,24 +399,6 @@
         "alt": "OB實務應用班第 3 張課程照片"
       },
       {
-        "src": "assets/images/memories/learning-10.webp",
-        "thumbnail": "assets/images/memories/learning-10-thumb.webp",
-        "caption": "基層主管研習營（1）",
-        "alt": "基層主管研習營第 1 張課程照片"
-      },
-      {
-        "src": "assets/images/memories/learning-11.webp",
-        "thumbnail": "assets/images/memories/learning-11-thumb.webp",
-        "caption": "基層主管研習營（2）",
-        "alt": "基層主管研習營第 2 張課程照片"
-      },
-      {
-        "src": "assets/images/memories/learning-12.webp",
-        "thumbnail": "assets/images/memories/learning-12-thumb.webp",
-        "caption": "基層主管研習營（3）",
-        "alt": "基層主管研習營第 3 張課程照片"
-      },
-      {
         "src": "assets/images/memories/learning-13.webp",
         "thumbnail": "assets/images/memories/learning-13-thumb.webp",
         "caption": "客戶服務精進（1）",
@@ -487,6 +469,85 @@
         "thumbnail": "assets/images/memories/learning-24-thumb.webp",
         "caption": "銷售研討會（3）",
         "alt": "銷售研討會第 3 張課程照片"
+      }
+    ]
+  },
+  {
+    "id": "supervisor-camp",
+    "title": "基層主管研習營",
+    "description": "2026 年 11 月基層主管研習營活動紀錄。",
+    "photos": [
+      {
+        "src": "assets/images/memories/supervisor-camp-01.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-01-thumb.webp",
+        "caption": "基層主管研習營（1）",
+        "alt": "基層主管研習營第 1 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-02.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-02-thumb.webp",
+        "caption": "基層主管研習營（2）",
+        "alt": "基層主管研習營第 2 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-03.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-03-thumb.webp",
+        "caption": "基層主管研習營（3）",
+        "alt": "基層主管研習營第 3 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-04.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-04-thumb.webp",
+        "caption": "基層主管研習營（4）",
+        "alt": "基層主管研習營第 4 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-05.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-05-thumb.webp",
+        "caption": "基層主管研習營（5）",
+        "alt": "基層主管研習營第 5 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-06.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-06-thumb.webp",
+        "caption": "基層主管研習營（6）",
+        "alt": "基層主管研習營第 6 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-07.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-07-thumb.webp",
+        "caption": "基層主管研習營（7）",
+        "alt": "基層主管研習營第 7 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-08.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-08-thumb.webp",
+        "caption": "基層主管研習營（8）",
+        "alt": "基層主管研習營第 8 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-09.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-09-thumb.webp",
+        "caption": "基層主管研習營（9）",
+        "alt": "基層主管研習營第 9 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-10.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-10-thumb.webp",
+        "caption": "基層主管研習營（10）",
+        "alt": "基層主管研習營第 10 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-11.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-11-thumb.webp",
+        "caption": "基層主管研習營（11）",
+        "alt": "基層主管研習營第 11 張活動照片"
+      },
+      {
+        "src": "assets/images/memories/supervisor-camp-12.webp",
+        "thumbnail": "assets/images/memories/supervisor-camp-12-thumb.webp",
+        "caption": "基層主管研習營（12）",
+        "alt": "基層主管研習營第 12 張活動照片"
       }
     ]
   },

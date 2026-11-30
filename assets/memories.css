@@ -225,3 +225,5 @@
     background-position: right bottom;
   }
 }
+
+.memoryAlbum[data-theme="supervisor-camp"] { --album-paper: radial-gradient(ellipse at bottom left, #ccdfeb, #f4f9fc 70%); }
