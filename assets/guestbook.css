@@ -25,3 +25,5 @@
 .travelGuestbook .guestbookNotesHead h3 {color: #18384c; font-family: "Noto Serif TC", serif}
 .travelGuestbook .guestbookScope {border-left-color: #b89b68; color: #596970}
 .travelGuestbook .guestbookSubmit {background: #244653; color: #fffdf7}
+.travelGuestbook .guestbookNote p {overflow-wrap:anywhere; white-space:pre-wrap}
+.travelGuestbook .guestbookNote {min-width:0; overflow-wrap:anywhere}
