@@ -92,7 +92,8 @@
       card.style.backgroundColor=note ? colors[note.color] : '';
       card.classList.toggle('isTestPostcard',!!note);
       card.classList.remove('isExpanded');
-      const button=card.querySelector('.reviewExpand');button.setAttribute('aria-expanded','false');button.textContent='展開全文';
+      const button=card.querySelector('.reviewExpand');
+      if (button) {button.setAttribute('aria-expanded','false');button.textContent='展開全文';}
     });
     const badge=document.querySelector('.postcardTestBadge');
     badge.hidden=!accepting && !notes.length;
