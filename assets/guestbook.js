@@ -6,7 +6,7 @@
   dialog.className = 'travelGuestbook';
   dialog.setAttribute('aria-labelledby', 'guestbookTitle');
   dialog.innerHTML = `
-    <header class="guestbookHead"><div><p class="guestbookKicker">ON THE WAY · NOTES TO OUR NEXT SELVES</p><h2 id="guestbookTitle">你想寄給誰？</h2><p>寫下收信人的名字，以及你想對他說的話。</p></div><button type="button" class="guestbookClose" aria-label="關閉留言板">×</button></header>
+    <header class="guestbookHead"><div><p class="guestbookKicker">ON THE WAY · NOTES TO OUR NEXT SELVES</p><h2 id="guestbookTitle">有些話，想留給你</h2><p>寫下收信人的名字，以及你想對他說的話。</p></div><button type="button" class="guestbookClose" aria-label="關閉留言板">×</button></header>
     <p class="guestbookScope">${endpoint ? '送出後，開啟這面留言牆的人都能看到這封信。' : '信件會留在這個瀏覽器，供你日後翻閱。'}</p>
     <div class="guestbookLayout"><form class="guestbookForm">
       <p class="guestbookFormTitle">寫一封信 ✉</p>
