@@ -6,3 +6,22 @@
 @media(max-width:780px){.guestbookLayout{grid-template-columns:1fr}.travelGuestbook{padding:22px}.guestbookForm{padding:18px}.guestbookEmpty{padding:28px 16px}}
 @media(max-width:480px){.travelGuestbook{padding:18px 14px;width:calc(100% - 16px)}.guestbookKicker{font-size:9px}.guestbookHead>div>p:last-child{font-size:12px}.guestbookWall{gap:24px 14px}.guestbookNote{padding:20px 12px 10px}.guestbookNote>p{font-size:13px}.guestbookScope{font-size:11px}.guestbookNotesHead h3{font-size:21px}}
 .guestbookTestControls{border:1px dashed #7bb8ae;border-radius:12px;padding:14px;background:#ffffffb0;margin:0 0 22px}.guestbookTestState{font-size:13px;line-height:1.7;color:#315e62;margin:0 0 12px}.guestbookTestControls>div{display:flex;gap:8px;flex-wrap:wrap}.guestbookTestControls button{min-height:44px;padding:9px 14px;border:1px solid #93bab5;border-radius:999px;background:white;color:#285e66;font-size:12px}.guestbookTestControls button:first-child{background:#25898d;color:white}.guestbookTestControls button:disabled{opacity:.4;cursor:default}#voices .postcardTestLaunch{display:block;margin:0 0 24px;min-height:44px;padding:9px 18px;border:1px solid #9ac7dd;border-radius:999px;background:#ffffff14;color:#cce6f2;cursor:pointer;font:inherit;font-size:12px}#voices .postcardTestBadge{color:#ffe28b;font-size:13px;line-height:1.8;margin:0 0 12px}.guestbookForm input:disabled,.guestbookForm textarea:disabled{background:#f2f4f0;color:#7d8b85}
+
+.travelGuestbook {
+  border: 1px solid #d8c8ab;
+  border-radius: 12px;
+  background: #fbf7ee;
+  color: #18384c;
+  font-family: "Noto Sans TC", sans-serif;
+}
+.travelGuestbook h2 {font-family: "Noto Serif TC", serif; font-weight: 600; letter-spacing: .02em}
+.travelGuestbook .guestbookKicker {color: #746142; font-family: "DM Sans", sans-serif}
+.travelGuestbook .guestbookHead > div > p:last-child {color: #596970}
+.travelGuestbook .guestbookForm,
+.travelGuestbook .guestbookForm input:not([type]),
+.travelGuestbook .guestbookForm textarea,
+.travelGuestbook .guestbookClose {border-color: #d8c8ab; background: #fffdf7}
+.travelGuestbook .guestbookFormTitle,
+.travelGuestbook .guestbookNotesHead h3 {color: #18384c; font-family: "Noto Serif TC", serif}
+.travelGuestbook .guestbookScope {border-left-color: #b89b68; color: #596970}
+.travelGuestbook .guestbookSubmit {background: #244653; color: #fffdf7}
