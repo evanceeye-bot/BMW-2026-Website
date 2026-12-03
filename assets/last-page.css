@@ -144,18 +144,17 @@
   letter-spacing: .02em;
 }
 #next .lastPageMailButton {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
-  min-height: 44px;
-  padding: 7px 13px;
-  border: 1px solid #b9a37e;
-  border-radius: 3px;
-  background: #fffcf4;
-  color: #18384c;
-  font: 600 15px/1.55 "Noto Sans TC", sans-serif;
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #c7b38e;
+  border-radius: 50%;
+  background: #f5eddb;
+  color: #78603b;
   cursor: pointer;
 }
-#next .lastPageMailButton:hover {background: #f4ead5}
-#next .lastPageMailButton svg {width: 18px; height: 18px; stroke: currentColor; stroke-width: 1.4}
+#next .lastPageMailButton:hover {background: #ecdfc2}
+#next .lastPageMailButton:focus-visible {outline: 2px solid #78603b; outline-offset: 3px}
+#next .lastPageMailButton svg {width: 19px; height: 19px; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round}
