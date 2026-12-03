@@ -85,6 +85,12 @@ filter:blur(.2px)}.routeSVG{position:absolute;inset:0;width:100%;height:100%}.ro
 .storyPostcardCopy{padding:clamp(18px,4vw,36px)}
 .storyPostcardCopy h2{font-size:clamp(22px,3.8vw,32px);line-height:1.35;margin:0 0 12px;text-wrap:balance}
 .storyPostcardCopy p{font-size:clamp(16px,2vw,18px);line-height:1.85;margin:0}
+
+.lastPageMail{position:relative;width:min(100%,480px);margin:28px auto 24px;padding:24px 12px 6px;border-top:1px solid #deceb0;text-align:center;color:#17364b}
+.lastPageMail h3{font:700 clamp(24px,3vw,32px)/1.35 "Noto Serif TC",serif;margin:0 0 8px}
+.lastPageMail p{margin:0 0 16px;color:#526772;line-height:1.65}
+.lastPageMailButton{min-height:44px;padding:8px 22px;border:1px solid #244c5a;border-radius:999px;background:#244c5a;color:#fff;cursor:pointer;font:inherit}
+.lastPageMailButton:hover{background:#17364b}
 </style>
 
 <style id="travel-demo-style">
@@ -454,6 +460,11 @@ filter:blur(.2px)}.routeSVG{position:absolute;inset:0;width:100%;height:100%}.ro
         <div class="lastPageReveal" id="lastPageReveal" role="region" aria-labelledby="lastPageMessageTitle" hidden></div>
       </div>
       <p class="lastPageHint">點開它，看看旅程最後留下了什麼。</p>
+      <section class="lastPageMail" aria-labelledby="lastPageMailTitle">
+        <h3 id="lastPageMailTitle">你想寄給誰？</h3>
+        <p>給一路同行的夥伴，也給想說聲謝謝的自己。</p>
+        <button type="button" class="lastPageMailButton" disabled>寫一封信 <span aria-hidden="true">↗</span></button>
+      </section>
       <div class="lastPageColophon" aria-hidden="true"><span>Our Journey, Our Story</span><span>BMW 2026</span></div>
       <p class="lastPageStatus" role="status" aria-live="polite"></p>
       <noscript><p class="lastPageNoScript">請啟用 JavaScript，開啟旅程最後一封信。</p></noscript>
@@ -613,7 +624,7 @@ storyDialog.addEventListener('cancel', () => {
 <div class="albumStage"><div class="albumSpread"></div><p class="albumEmpty">活動照片整理中，敬請期待。</p><button type="button" class="albumPrev" aria-label="上一頁照片">‹</button><button type="button" class="albumNext" aria-label="下一頁照片">›</button></div>
 <div class="albumControls"><button type="button" class="albumPlay">播放相簿</button><p class="albumCounter" role="status" aria-live="polite"></p></div><div class="albumThumbs" role="group" aria-label="選擇相簿照片"></div>
 </dialog><script src="assets/memories.js?v=24" defer></script>
-<script src="assets/guestbook.js?v=2" defer></script>
+<script src="assets/guestbook.js?v=3" defer></script>
 <script src="assets/last-page.js?v=4" defer></script>
 <script src="assets/bgm.js?v=2" defer></script>
 </body></html>
