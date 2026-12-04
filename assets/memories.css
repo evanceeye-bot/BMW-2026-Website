@@ -179,7 +179,7 @@
 }
 .memoryAlbum .albumFrame {
   min-width: 0;
-  max-width: 48%;
+  max-width: 100%;
   width: calc(var(--photo-height) * var(--photo-ratio, 1.5) + 16px);
   --photo-height: min(34vh, 340px);
   margin: 0;

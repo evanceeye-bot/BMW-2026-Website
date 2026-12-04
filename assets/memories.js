@@ -11,36 +11,30 @@
   function stop() { clearInterval(timer); timer = null; play.textContent = '播放相簿'; play.setAttribute('aria-pressed', 'false'); }
   function show(position) {
     const photos = current.photos;
-    const pageCount = Math.ceil(photos.length / 2);
-    index = (position + pageCount) % pageCount;
-    const first = index * 2;
-    const pair = photos.slice(first, first + 2);
-    spread.replaceChildren(...pair.map((photo, offset) => {
-      const frame = document.createElement('figure');
-      frame.className = 'albumFrame';
-      const image = document.createElement('img');
-      image.className = 'albumMainImage';
-      image.addEventListener('load', () => {
-        frame.style.setProperty('--photo-ratio', image.naturalWidth / image.naturalHeight);
-      }, {once: true});
-      image.src = photo.src;
-      image.alt = photo.alt || photo.caption || `${current.title}花絮，第 ${first + offset + 1} 張`;
-      const caption = document.createElement('figcaption');
-      caption.textContent = photo.caption || '';
-      frame.append(image, caption);
-      return frame;
-    }));
-    const range = pair.length === 2 ? `${first + 1}–${first + 2}` : first + 1;
-    select('.albumCounter').textContent = `${range} / ${photos.length}`;
-    [...thumbs.children].forEach((button, i) => button.setAttribute('aria-current', String(i >= first && i < first + pair.length)));
-    const active = thumbs.children[first];
-
+    index = (position + photos.length) % photos.length;
+    const photo = photos[index];
+    const frame = document.createElement('figure');
+    frame.className = 'albumFrame';
+    const image = document.createElement('img');
+    image.className = 'albumMainImage';
+    image.addEventListener('load', () => {
+      frame.style.setProperty('--photo-ratio', image.naturalWidth / image.naturalHeight);
+    }, {once: true});
+    image.src = photo.src;
+    image.alt = photo.alt || photo.caption || `${current.title}花絮，第 ${index + 1} 張`;
+    const caption = document.createElement('figcaption');
+    caption.textContent = photo.caption || '';
+    frame.append(image, caption);
+    spread.replaceChildren(frame);
+    select('.albumCounter').textContent = `${index + 1} / ${photos.length}`;
+    [...thumbs.children].forEach((button, i) => button.setAttribute('aria-current', String(i === index)));
+    const active = thumbs.children[index];
     if (active) thumbs.scrollLeft = active.offsetLeft - thumbs.offsetLeft - thumbs.clientWidth / 2 + active.clientWidth / 2;
   }
   function open(album, button) {
     stop(); current = album; index = 0; returnFocus = button;
     dialog.dataset.theme = album.id;
-    dialog.classList.remove('isViewingPhoto');
+    dialog.classList.toggle('isViewingPhoto', album.id === 'dialogue');
     select('.albumEyebrow').textContent = album.id === 'dialogue' ? 'GOOD TALKS · GREAT MEMORIES' : `PHOTO DIARY / ${String(entries.indexOf(button) + 1).padStart(2, '0')}`;
     select('#memoryAlbumTitle').textContent = album.title;
     select('#memoryAlbumDescription').textContent = album.description;
@@ -63,7 +57,7 @@
         thumb.append(title);
         thumb.setAttribute('aria-label', `查看第 ${i + 1} 張照片：${photo.caption}`);
       }
-      thumb.addEventListener('click', () => { stop(); show(Math.floor(i / 2)); if (album.id === 'dialogue') { dialog.classList.add('isViewingPhoto'); dialog.scrollTo({top:0,behavior:'instant'}); } }); thumbs.append(thumb);
+      thumb.addEventListener('click', () => { stop(); show(i); if (album.id === 'dialogue') dialog.scrollTo({top:0,behavior:'instant'}); }); thumbs.append(thumb);
     });
     oldOverflow = document.body.style.overflow; document.body.style.overflow = 'hidden';
     dialog.showModal(); dialog.scrollTop = 0;
@@ -76,7 +70,7 @@
   play.addEventListener('click', () => {
     if (timer) return stop();
     play.textContent = '暫停播放'; play.setAttribute('aria-pressed', 'true');
-    timer = setInterval(() => { if (index === Math.ceil(current.photos.length / 2) - 1) stop(); else show(index + 1); }, 4500);
+    timer = setInterval(() => { if (index === current.photos.length - 1) stop(); else show(index + 1); }, 4500);
   });
   select('.albumClose').addEventListener('click', () => dialog.close());
   dialog.addEventListener('close', () => { stop(); document.body.style.overflow = oldOverflow; spread.replaceChildren(); returnFocus?.focus({preventScroll:true}); });
