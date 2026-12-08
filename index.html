@@ -54,7 +54,7 @@ filter:blur(.2px)}.routeSVG{position:absolute;inset:0;width:100%;height:100%}.ro
 .journalSection{padding-top:75px;padding-bottom:54px;background:linear-gradient(140deg,#f8fcff 10%,#fffdf6 90%)}
 .journalWrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:clamp(22px,4vw,72px);align-items:center}
 .journalCopy h2{font-size:clamp(34px,3.5vw,53px);line-height:1.25}
-.journalCopy .journalPhrase{display:inline-block;white-space:nowrap}
+#memories .journalPhrase,.journalCopy .journalPhrase{display:inline-block;white-space:nowrap}
 .journalCopy .lede{max-width:460px;font-size:17px;line-height:2}
 .journalSubline{margin-top:26px;font:800 10px "DM Sans",sans-serif;letter-spacing:.13em;color:#8aa5b5}
 .journalSun{color:#f0b732;font-size:18px;vertical-align:middle;padding:0 6px}
@@ -356,10 +356,11 @@ filter:blur(.2px)}.routeSVG{position:absolute;inset:0;width:100%;height:100%}.ro
 <link rel="stylesheet" href="assets/last-page.css?v=12">
 <link rel="stylesheet" href="assets/bgm.css?v=1">
 <meta name="guestbook-api" content="https://bmw-journey-letters.evance-eye.workers.dev/letters?v=1">
+<link rel="canonical" href="https://evanceeye-bot.github.io/BMW-2026-Website/">
 </head>
 <body>
 <nav class="nav"><div class="brand">ON THE <span>WAY</span></div><div class="navlinks">
-<a href="#journey">BOARDING PASS</a><a href="#stories">TRIPS</a><a href="#memories">MEMORIES</a><a href="#voices">POSTCARDS</a><a href="#guestbook">GUESTBOOK</a>
+<a href="#journey">BOARDING PASS</a><a href="#stories">TRIPS</a><a href="#memories">MEMORIES</a><a href="#voices">REVIEWS</a><a href="#guestbook">GUESTBOOK</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="heroClean"></div><h1 class="heroTagline">一路向前，精彩不斷！</h1></header>
@@ -384,14 +385,14 @@ filter:blur(.2px)}.routeSVG{position:absolute;inset:0;width:100%;height:100%}.ro
 <div class="ticketStub"><span class="ticketHeaderBrand"><span aria-hidden="true">✈</span> BOARDING PASS</span><span class="ticketHeaderCaption">BMW 2026 · ANNUAL JOURNEY</span></div>
 <div class="ticketMain">
 <div class="ticketTitle"><strong>BMW 2026</strong><em lang="en">Our Journey, Our Story</em></div>
-<div class="flight" aria-label="年度旅程登機資訊"><div><span>PASSENGERS 旅客</span><b class="ticketValue">客服團隊全體夥伴</b></div><div><span>TRAVEL PERIOD 旅程期間</span><b class="ticketValue">JAN — DEC 2026</b></div><div><span>DESTINATION 目的地</span><b class="ticketValue">115，一路同行</b></div><div><span>BOARDING 登機狀態</span><b class="ticketValue boardingStatus">READY TO GO</b></div></div>
-</div><div class="ticketSide"><div class="ticketSideHeader">BOARDING PASS <span aria-hidden="true">✈</span></div><div class="ticketSideBody"><div class="ticketSideBrand"><div class="ticketSideTitle">經營管理研討會<small lang="en">BUSINESS MANAGEMENT WORKSHOP</small></div><img class="ticketCompanyLogo" src="assets/images/honghwa-logo.png" alt="宏華國際 Logo" width="525" height="502"></div><div class="ticketSideLabel">CUSTOMER SERVICE TEAM</div><div class="ticketFlightInfo" aria-label="FLIGHT NO. BMW116 ｜ GATE I68"><div><span>FLIGHT NO.</span><b>BMW116</b></div><i aria-hidden="true"></i><div><span>GATE</span><b>I68</b></div></div><div class="barcode" aria-hidden="true"><img src="assets/images/boarding-barcode.png" alt="" width="435" height="108"></div><div class="ticketWish">THE JOURNEY CONTINUES.</div></div></div>
+<div class="flight" aria-label="年度旅程登機資訊"><div><span>PASSENGERS 旅客</span><b class="ticketValue">客服團隊全體夥伴</b></div><div><span>TRAVEL PERIOD 旅程期間</span><b class="ticketValue">JAN — DEC 2026</b></div><div><span>YEAR IN REVIEW 年度回顧</span><b class="ticketValue">115，一路同行</b></div><div><span>BOARDING 登機狀態</span><b class="ticketValue boardingStatus">READY TO GO</b></div></div>
+</div><div class="ticketSide"><div class="ticketSideHeader">BOARDING PASS <span aria-hidden="true">✈</span></div><div class="ticketSideBody"><div class="ticketSideBrand"><div class="ticketSideTitle">經營管理研討會<small lang="en">BUSINESS MANAGEMENT WORKSHOP</small></div><img class="ticketCompanyLogo" src="assets/images/honghwa-logo.png" alt="宏華國際 Logo" width="525" height="502"></div><div class="ticketSideLabel">CUSTOMER SERVICE TEAM</div><div class="ticketFlightInfo" aria-label="FLIGHT NO. BMW 116 ｜ GATE I68"><div><span>FLIGHT NO.</span><b>BMW 116</b></div><i aria-hidden="true"></i><div><span>GATE</span><b>I68</b></div></div><div class="barcode" aria-hidden="true"><img src="assets/images/boarding-barcode.png" alt="" width="435" height="108"></div><div class="ticketWish">THE JOURNEY CONTINUES.</div></div></div>
 </div>
 </div>
 </section>
 
 <section class="section" id="stories">
-<div class="shell"><div class="kicker">OUR STORIES</div><h2>站站有驚喜，現在就出發</h2><p class="lede">六款精選行程，挑一趟最想去的。</p><div class="storyGrid">
+<div class="shell"><div class="kicker">CURATED TRIPS</div><h2>站站有驚喜，選好就出發</h2><p class="lede">六款精選行程，點開看各站風景。</p><div class="storyGrid">
 <button class="story" data-story="01" aria-label="第1站：出發吧！旅行模式 ON">
   <img src="assets/images/story-unified-01.jpg?v=no-explore" alt="出發吧！旅行模式 ON" width="1254" height="1254" loading="lazy">
 </button>
@@ -404,18 +405,18 @@ filter:blur(.2px)}.routeSVG{position:absolute;inset:0;width:100%;height:100%}.ro
 <button class="story" data-story="04" aria-label="第4站：旅行開外掛！私藏路線大公開">
   <img src="assets/images/story-unified-04.jpg?v=no-explore" alt="旅行開外掛！私藏路線大公開" width="1254" height="1254" loading="lazy">
 </button>
-<button class="story" data-story="05" aria-label="第5站：月台廣播：終點站到了?">
-  <img src="assets/images/story-rail-05.webp?v=no-explore" alt="月台廣播：終點站到了?" width="1254" height="1254" loading="lazy">
+<button class="story" data-story="05" aria-label="第5站：月台廣播：終點站到了？">
+  <img src="assets/images/story-rail-05.webp?v=no-explore" alt="月台廣播：終點站到了？" width="1254" height="1254" loading="lazy">
 </button>
 <button class="story" data-story="06" aria-label="第6站：一生至少一次！夢幻體驗清單">
   <img src="assets/images/story-dream-06.webp?v=no-explore" alt="一生至少一次！夢幻體驗清單" width="1254" height="1254" loading="lazy">
 </button></div></div>
 </section>
 
-<section class="section memory" id="memories"><div class="shell"><div class="kicker">TRAVEL MEMORIES</div><h2>走過的風景，都是我們的里程。</h2><p class="lede">每一次並肩出發、每一個爆笑瞬間，都會變成下一段旅程的養分。</p><div class="albumRailToolbar"><p>左右滑動，翻閱八本旅程相簿</p><div><button type="button" class="albumRailPrev" aria-label="往前查看相簿">←</button><button type="button" class="albumRailNext" aria-label="往後查看相簿">→</button></div></div><div class="polas" aria-label="六本旅程相簿"><button type="button" class="pola albumEntry" data-album="food" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/rebuild-food-01-thumb.webp" alt="" loading="lazy"><b>旅途剪影</b><span class="albumEntryNote">13 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="celebrate" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/rebuild-celebrate-01-thumb.webp" alt="" loading="lazy"><b>同行片刻</b><span class="albumEntryNote">13 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="together" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/rebuild-together-01-thumb.webp" alt="" loading="lazy"><b>相聚時光</b><span class="albumEntryNote">13 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="esg" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/esg-08-thumb.webp" alt="" loading="lazy"><b>ESG 活動</b><span class="albumEntryNote">13 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="learning" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/learning-01-thumb.webp" alt="" loading="lazy"><b>學習側記</b><span class="albumEntryNote">21 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="supervisor-camp" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/supervisor-camp-01-thumb.webp" alt="" loading="lazy"><b>基層主管研習營</b><span class="albumEntryNote">12 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="dialogue" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/dialogue-new-10.webp" alt="8月25日 · 板橋員工座談會合照" loading="lazy"><b>員工座談會</b><span class="albumEntryNote">12 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="csea" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/csea-05-thumb.webp" alt="" loading="lazy"><b>卓越客戶服務大獎</b><span class="albumEntryNote">8 張照片 · 點開相簿 ↗</span></button></div></div></section>
+<section class="section memory" id="memories"><div class="shell"><div class="kicker">TRAVEL MEMORIES</div><h2><span class="journalPhrase">這些畫面，</span><wbr><span class="journalPhrase">我們一起留下</span></h2><p class="lede">活動、學習、座談與榮耀，都收在這八本相簿裡。</p><div class="albumRailToolbar"><p>左右滑動，翻閱八本旅程相簿</p><div><button type="button" class="albumRailPrev" aria-label="往前查看相簿">←</button><button type="button" class="albumRailNext" aria-label="往後查看相簿">→</button></div></div><div class="polas" aria-label="八本旅程相簿"><button type="button" class="pola albumEntry" data-album="food" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/rebuild-food-01-thumb.webp" alt="" loading="lazy"><b>旅途剪影</b><span class="albumEntryNote">13 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="celebrate" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/rebuild-celebrate-01-thumb.webp" alt="" loading="lazy"><b>同行片刻</b><span class="albumEntryNote">13 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="together" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/rebuild-together-01-thumb.webp" alt="" loading="lazy"><b>相聚時光</b><span class="albumEntryNote">13 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="esg" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/esg-08-thumb.webp" alt="" loading="lazy"><b>ESG 活動</b><span class="albumEntryNote">13 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="learning" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/learning-01-thumb.webp" alt="" loading="lazy"><b>學習側記</b><span class="albumEntryNote">21 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="supervisor-camp" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/supervisor-camp-01-thumb.webp" alt="" loading="lazy"><b>基層主管研習營</b><span class="albumEntryNote">12 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="dialogue" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/dialogue-new-10.webp" alt="8月25日 · 板橋員工座談會合照" loading="lazy"><b>員工座談會</b><span class="albumEntryNote">12 張照片 · 點開相簿 ↗</span></button><button type="button" class="pola albumEntry" data-album="csea" aria-haspopup="dialog" aria-controls="memoryAlbum"><img src="assets/images/memories/csea-05-thumb.webp" alt="" loading="lazy"><b>卓越客戶服務大獎</b><span class="albumEntryNote">8 張照片 · 點開相簿 ↗</span></button></div></div></section>
 
 <section class="section reviewsSec" id="voices"><div class="shell">
-<div class="postcardHeading"><div><div class="kicker">TRAVELERS’ VOICES · BMW 2026</div><h2>來自旅伴的五星推薦</h2></div><p class="postcardSubtitle">旅伴明信片<span>POSTCARDS FROM OUR JOURNEY</span></p></div>
+<div class="postcardHeading"><div><div class="kicker">TRAVELERS’ VOICES · BMW 2026</div><h2>來自旅伴的五星推薦</h2></div><p class="postcardSubtitle">同仁的學習與工作回饋</p></div>
 <div class="reviews"><article class="review"><header class="postcardTop"><div class="postcardIdentity"><b>【管理效能聚焦：找回主管的節奏與熱情】</b><svg class="postcardHeart" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33C12 27 3 21 5 13C7 5 16 7 20 13C24 3 35 6 35 14C35 22 26 29 20 33Z"/><path d="M21 35C12 28 2 23 4 14M22 12C27 5 37 9 33 19"/></svg></div><div class="stars" aria-hidden="true">★★★★★</div></header><p id="review-text-1">課程中教學的自我檢視工作效能方法簡明易懂，亦可透用在個人學習、生活規劃上起到去蕪存菁的功用，對於提升個人工作的效率是有幫助的，工作有效率、生活也會更輕鬆自在些，惟知易行難，改變習慣不容易，改變後的堅持下去更是挑戰，此次課程教學的技巧，實際執行不困難，會努力&quot;堅持&quot;持續&quot;下去，希望今年於工作、生活都可以達成個人期望的目標。</p></article>
 <article class="review"><header class="postcardTop"><div class="postcardIdentity"><b>【管理效能聚焦：找回主管的節奏與熱情】</b><svg class="postcardHeart" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33C12 27 3 21 5 13C7 5 16 7 20 13C24 3 35 6 35 14C35 22 26 29 20 33Z"/><path d="M21 35C12 28 2 23 4 14M22 12C27 5 37 9 33 19"/></svg></div><div class="stars" aria-hidden="true">★★★★★</div></header><p id="review-text-2">本次課程可感受到事前經過充分溝通故能產生工作上問題共鳴，進而可吸取課堂上所需，並著手精進工作效能。</p></article>
 <article class="review"><header class="postcardTop"><div class="postcardIdentity"><b>AI時代的管理影響力-讓團隊展現最好的自己</b><svg class="postcardHeart" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 33C12 27 3 21 5 13C7 5 16 7 20 13C24 3 35 6 35 14C35 22 26 29 20 33Z"/><path d="M21 35C12 28 2 23 4 14M22 12C27 5 37 9 33 19"/></svg></div><div class="stars" aria-hidden="true">★★★★★</div></header><p id="review-text-3">主管的影響力，不單只是一次重大的決策，是在每天持續所做所為的正確選擇；團隊的樣子，也是這些累積後最真實的展現。   要做的是從自身開始，轉化思維在現場不斷成長</p></article>
@@ -457,7 +458,7 @@ filter:blur(.2px)}.routeSVG{position:absolute;inset:0;width:100%;height:100%}.ro
       <p class="lastPageHint">點開它，看看旅程最後留下了什麼。</p>
       <section id="guestbook" class="lastPageMail" aria-labelledby="lastPageMailTitle">
         <h3 id="lastPageMailTitle">有些話，想留給你</h3>
-        <button type="button" class="lastPageMailButton" aria-label="寫一封信" title="寫一封信" disabled>
+        <button type="button" class="lastPageMailButton" aria-label="開啟留言板" title="開啟留言板" disabled>
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 15.7-1 5.3 5.3-1L20 8.3a2.8 2.8 0 0 0-4-4L4 15.7Zm10.3-9.5 3.5 3.5M4 15.7l4.3 4.3"/></svg>
         </button>
       </section>
@@ -680,7 +681,6 @@ storyDialog.addEventListener('cancel', () => {
  } else { button.hidden = false; }
 })();
 </script>
-<a class="demoBadge" href="#top" aria-label="網站導覽：回到頁首">網站導覽 ↑</a>
 <audio id="siteBgm" src="assets/audio/2026-bmw.mp3" autoplay preload="auto" loop hidden></audio>
 <button class="bgmToggle" type="button" aria-controls="siteBgm" aria-pressed="false" disabled><span class="bgmIcon" aria-hidden="true"><i></i><i></i><i></i></span><span class="bgmLabel">音樂準備中</span></button>
 <span class="bgmStatus" role="status" aria-live="polite"></span>
@@ -689,7 +689,7 @@ storyDialog.addEventListener('cancel', () => {
 <div class="albumStage"><div class="albumSpread"></div><p class="albumEmpty">活動照片整理中，敬請期待。</p><button type="button" class="albumPrev" aria-label="上一張照片">‹</button><button type="button" class="albumNext" aria-label="下一張照片">›</button></div>
 <div class="albumControls"><button type="button" class="albumPlay">播放相簿</button><p class="albumCounter" role="status" aria-live="polite"></p></div><div class="albumThumbs" role="group" aria-label="選擇相簿照片"></div>
 </dialog><script src="assets/memories.js?v=25" defer></script>
-<script src="assets/guestbook.js?v=7" defer></script>
+<script src="assets/guestbook.js?v=8" defer></script>
 <script src="assets/last-page.js?v=4" defer></script>
 <script src="assets/bgm.js?v=2" defer></script>
 </body></html>

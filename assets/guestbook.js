@@ -9,7 +9,6 @@
     <header class="guestbookHead"><div><p class="guestbookKicker">ON THE WAY · NOTES TO OUR NEXT SELVES</p><h2 id="guestbookTitle">有些話，想留給你</h2><p>寫下收信人的名字，以及你想對他說的話。</p></div><button type="button" class="guestbookClose" aria-label="關閉留言板">×</button></header>
     <p class="guestbookScope">${endpoint ? '送出後，開啟這面留言牆的人都能看到這封信。' : '信件會留在這個瀏覽器，供你日後翻閱。'}</p>
     <div class="guestbookLayout"><form class="guestbookForm">
-      <p class="guestbookFormTitle">寫一封信 ✉</p>
       <label for="guestbookRecipient">收信人 <span>選填</span></label><input id="guestbookRecipient" name="recipient" maxlength="30" autocomplete="off" placeholder="例如：一直陪著我的夥伴、未來的自己">
       <label for="guestbookName">你的名字或暱稱 <span>選填</span></label><input id="guestbookName" name="nickname" maxlength="20" autocomplete="off" placeholder="例如：一起出發的旅伴">
       <label for="guestbookMessage">想留下的話</label><textarea id="guestbookMessage" name="message" required rows="5" placeholder="有句話想對你說……"></textarea>
